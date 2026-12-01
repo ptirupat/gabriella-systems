@@ -6,6 +6,21 @@ Related: [website-updates.md](./website-updates.md) (claims policy), [homepage-h
 
 ---
 
+## 2026-11-30
+
+### Product, Showcase, and legal copy for review (draft)
+
+- Front knee angle on Product and Home is tagged Front-on and is estimated when the plant is clear. In the filming table, Bowler’s end is “When the plant is clear” rather than a sure Yes, and Side-on is No for that row.
+- Ball speed no longer carries a plus or minus 20 percent band. The phrase “a rough estimate, not a radar reading” stays.
+- The Showcase line now says the analysis works with the camera on a tripod.
+- Where a card used to say a result was not estimated, it now says “Not enough to estimate.”
+- Privacy section 4, Terms section 3, and the Youth data page say this pilot does not accept footage of anyone under 18. The Youth page remains a later-phase policy, with a note at the top that it does not apply to the current pilot.
+- The Settings sentence on Privacy and Terms is: “You can opt in, or turn this off, anytime in Settings. Each upload can use a different choice.”
+- “Gabriella Systems, Florida” is unchanged. Pages edited in this draft say last updated November 30, 2026.
+- The duplicate Academies bullet about batting and bowling analysis from ordinary camera recordings is removed. The bullet that keeps a note when something cannot be estimated stays.
+- Product ball tracking no longer says “A 3D path of the ball through the delivery, with no numbers on the path.” It now says “The tracked ball path drawn on the video, with no numbers on it.” No Home cards were added.
+- Draft only. No clips, images, DNS, or `metric-status.js` switch values were changed.
+
 ## 2026-11-24
 
 ### Branded 404, match and practice wording, terms estimates, social tags

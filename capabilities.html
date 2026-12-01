@@ -44,6 +44,7 @@
       <p class="eyebrow eyebrow--dark">Product</p>
       <h1>Batting and bowling analysis from real match and practice video, filmed from more than one viewpoint.</h1>
       <p>Film from more than one angle, and Gabriella reads each view for the analysis it can see. Each section has a clip, a plain description, and when that result can be shown. The software works with the camera you have.</p>
+      <p>Last updated: November 30, 2026</p>
     </div>
   </section>
 
@@ -69,7 +70,7 @@
             <span class="status-pill" hidden data-metric-switch="ball-tracking"></span>
           </div>
           <p class="lead lead--light" style="margin:16px 0">Where did the ball travel?</p>
-          <p style="margin:0 0 16px;color:var(--navy-900)">A 3D path of the ball through the delivery, with no numbers on the path.</p>
+          <p style="margin:0 0 16px;color:var(--navy-900)">The tracked ball path drawn on the video, with no numbers on it.</p>
           <ul class="cap-tags"><li>Front-on</li></ul>
           <p class="works-when" style="margin-top:16px"><strong>Works when</strong> Front-on batting, and the ball is visible for enough of the delivery.</p>
         </div>
@@ -94,9 +95,9 @@
             <span class="status-pill" hidden data-metric-switch="pitch-map"></span>
           </div>
           <p class="lead lead--light" style="margin:16px 0">Where did it pitch?</p>
-          <p style="margin:0 0 16px;color:var(--navy-900)">An estimated map of where the ball bounced, shown as a rough length band. If the bounce is not clear, the card says it was not estimated.</p>
+          <p style="margin:0 0 16px;color:var(--navy-900)">An estimated map of where the ball bounced, shown as a rough length band. If the bounce is not clear, the card says Not enough to estimate.</p>
           <ul class="cap-tags"><li>Front-on</li></ul>
-          <p class="works-when" style="margin-top:16px"><strong>Works when</strong> Front-on batting, a bounce is seen, and the pitch edges are visible. Otherwise the card says it was not estimated.</p>
+          <p class="works-when" style="margin-top:16px"><strong>Works when</strong> Front-on batting, a bounce is seen, and the pitch edges are visible. Otherwise the card says Not enough to estimate.</p>
         </div>
       </div>
     </article>
@@ -214,9 +215,9 @@
             <h2>Front knee angle</h2>
             <span class="status-pill" hidden></span>
           </div>
-          <p class="lead lead--light" style="margin:16px 0">An estimate of the bowler&#x27;s front knee angle at landing.</p>
-          <ul class="cap-tags"><li>Side-on</li></ul>
-          <p class="works-when" style="margin-top:16px"><strong>Works when</strong> A bowling delivery with the front leg visible at landing.</p>
+          <p class="lead lead--light" style="margin:16px 0">An estimate of the bowler&#x27;s front knee angle when the plant is clear.</p>
+          <ul class="cap-tags"><li>Front-on</li></ul>
+          <p class="works-when" style="margin-top:16px"><strong>Works when</strong> Front-on bowling, when the plant is clear.</p>
         </div>
       </div>
     </article>
@@ -287,9 +288,9 @@
             </tr>
             <tr>
               <th scope="row">Front knee angle</th>
-              <td data-label="Front-on (behind the bowler, facing the batter)">Possible when the front leg is visible at landing</td>
-              <td data-label="Side-on">Possible when the front leg is visible at plant</td>
-              <td data-label="Bowler’s end">Yes</td>
+              <td data-label="Front-on (behind the bowler, facing the batter)">When the plant is clear</td>
+              <td data-label="Side-on">No</td>
+              <td data-label="Bowler’s end">When the plant is clear</td>
             </tr>
             <tr>
               <th scope="row">Ball speed</th>
@@ -322,7 +323,7 @@
         <h2>How accurate is it?</h2>
       </header>
       <div class="accuracy-block">
-        <p>Gabriella estimates results from ordinary video. When we cannot trust a result, we say so and leave it blank. Ball speed is a rough estimate with a plus or minus 20 percent band, not a radar reading. Pitch map and shot direction are estimates from the ball path, not a survey of the pitch.</p>
+        <p>Gabriella estimates results from ordinary video. When we cannot trust a result, we say so and leave it blank. Ball speed is a rough estimate, not a radar reading. Pitch map and shot direction are estimates from the ball path, not a survey of the pitch.</p>
         <p class="estimate-line">Estimated from ordinary video, not an exact reading.</p>
       </div>
     </div>
