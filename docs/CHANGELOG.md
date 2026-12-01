@@ -18,7 +18,7 @@ Related: [website-updates.md](./website-updates.md) (claims policy), [homepage-h
 - The Settings sentence on Privacy and Terms is: “You can opt in, or turn this off, anytime in Settings. Each upload can use a different choice.”
 - “Gabriella Systems, Florida” is unchanged. Pages edited in this draft say last updated November 30, 2026.
 - The duplicate Academies bullet about batting and bowling analysis from ordinary camera recordings is removed. The bullet that keeps a note when something cannot be estimated stays.
-- “A 3D path of the ball through the delivery, with no numbers on the path.” remains on Product (`capabilities.html`, Ball tracking). No Home cards were added.
+- Product ball tracking no longer says “A 3D path of the ball through the delivery, with no numbers on the path.” It now says “The tracked ball path drawn on the video, with no numbers on it.” No Home cards were added.
 - Draft only. No clips, images, DNS, or `metric-status.js` switch values were changed.
 
 ## 2026-11-24
